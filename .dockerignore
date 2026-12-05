@@ -1,0 +1,5 @@
+.git
+.env
+node_modules
+storage/framework/air
+storage/framework/air-queue
