@@ -19,6 +19,16 @@ Laravel is accessible, powerful, and provides tools required for large, robust a
 
 ## Learning Laravel
 
+## Local playground
+
+Start Postgres with `docker compose up -d`, then run `pnpm dev`. The local database uses `127.0.0.1:5433`; run `laravel migrate` when you add migrations. Register at `/register`, sign in at `/login`, and try the sample mail page at `/mail`. The local `log` mailer records messages in application logs instead of sending externally.
+
+Laravel Go includes session authentication, password hashing, validation, ORM and migrations, cache, queues, mail transports, events, scheduling, file storage, and Inertia integration. This playground demonstrates tasks, auth, and mail; the other services can be wired into app flows as needed.
+
+## Railway CLI
+
+The CLI is installed at `~/.railway/bin/railway`. Run `pnpm railway --version`, sign in with `pnpm railway login`, and inspect infrastructure with `pnpm railway config plan`. After reviewing the plan, apply it with `pnpm railway config apply`. IaC is in `.railway/railway.ts`.
+
 Laravel for Go has extensive and thorough [documentation](https://laravel.com/go/docs), making it a breeze to get started with the framework. If you're new to Laravel for Go, start with the [installation guide](https://laravel.com/go/docs/installation).
 
 ## Code of Conduct

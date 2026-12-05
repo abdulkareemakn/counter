@@ -1,4 +1,5 @@
 import { Form } from '@inertiajs/react';
+import { Link } from '@inertiajs/react';
 
 type Task = { id: number; title: string; done: boolean };
 
@@ -6,7 +7,8 @@ export default function Index({ tasks }: { tasks: Task[] }) {
     return <main className="mx-auto max-w-3xl px-6 py-16 text-zinc-900">
         <p className="text-sm font-semibold uppercase tracking-widest text-red-600">Laravel Go playground</p>
         <h1 className="mt-3 text-4xl font-bold">A small app, a full framework.</h1>
-        <p className="mt-3 text-zinc-600">Postgres persistence, model queries, request validation, Inertia, sessions, cache and queued jobs.</p>
+        <p className="mt-3 text-zinc-600">Postgres persistence, model queries, request validation, Inertia, sessions, cache, queued jobs and authentication.</p>
+        <nav className="mt-5 flex gap-4 text-sm underline"><Link href="/mail">Try mail</Link><Form action="/logout" method="post"><button>Sign out</button></Form></nav>
         <Form action="/tasks" method="post" className="mt-10 flex gap-3">
             <input name="title" required maxLength={255} placeholder="A task to try" className="min-w-0 flex-1 rounded-lg border px-4 py-3" />
             <button className="rounded-lg bg-zinc-900 px-5 py-3 font-medium text-white">Add task</button>
