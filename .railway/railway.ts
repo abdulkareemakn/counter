@@ -1,9 +1,9 @@
-import { defineRailway, postgres, project, preserve, service } from "railway/iac";
+import { defineRailway, github, postgres, project, preserve, service } from "railway/iac";
 
 export default defineRailway(() => {
   const db = postgres("postgres");
   const web = service("counter", {
-    build: { builder: "DOCKERFILE" },
+    source: github("abdulkareemakn/counter", { branch: "main" }),
     start: "./server",
     preDeploy: "./server migrate --force",
     env: {
