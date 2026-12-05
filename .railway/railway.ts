@@ -10,6 +10,7 @@ export default defineRailway(() => {
       DATABASE_URL: db.env.DATABASE_URL,
       APP_ENV: "production",
       APP_DEBUG: "false",
+      APP_URL: preserve(),
       APP_KEY: preserve(),
     },
   });
