@@ -22,5 +22,5 @@ COPY --from=build /app/database ./database
 COPY --from=build /app/resources ./resources
 COPY --from=build /app/bootstrap ./bootstrap
 COPY --from=build /app/public ./public
-ENV APP_ENV=production APP_DEBUG=false
+ENV APP_ENV=production APP_DEBUG=false SERVER_HOST=0.0.0.0 SERVER_PORT=8000 PORT=8000
 CMD ["./server"]
